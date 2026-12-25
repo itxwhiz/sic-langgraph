@@ -1,0 +1,28 @@
+{
+  "name": "sic-langgraph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Review an agent’s work and verify its SIC escrow payout in LangGraph.",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "test": "node --test *.test.mjs",
+    "test:anvil": "node demo.mjs --execute --check"
+  },
+  "dependencies": {
+    "@langchain/core": "1.5.7",
+    "@langchain/langgraph": "1.8.2",
+    "sic-escrow-mcp": "0.1.0",
+    "viem": "2.58.15",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@foundry-rs/anvil": "1.7.1",
+    "@openzeppelin/contracts": "5.3.0",
+    "solc": "0.8.26"
+  }
+}
